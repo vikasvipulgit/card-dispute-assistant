@@ -1,0 +1,8 @@
+transaction_id,merchant,transaction_date,amount,status
+TXN1001,Northstar Store,2026-11-20,2499.00,Completed
+TXN1002,Metro Fuel,2026-11-21,3500.00,Completed
+TXN1003,CloudNine Electronics,2026-11-22,12999.00,Completed
+TXN1004,Fresh Basket,2026-11-23,875.50,Completed
+TXN1005,City Hotel,2026-11-24,6200.00,Completed
+TXN1006,QuickCab,2026-11-25,425.00,Completed
+TXN1007,BookSquare,2026-11-26,1199.00,Completed
